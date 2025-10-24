@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cache Policy Simulator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Cache Policy Simulator</h1>
+    <p>Compare FIFO, LRU, and OPT page replacement on the same reference stream.</p>
+
+    <section class="controls">
+      <label>Frames
+        <input id="frames" type="number" min="2" max="12" value="4" />
+      </label>
+      <label>Reference stream
+        <input id="stream" type="text" value="7 0 1 2 0 3 0 4 2 3 0 3 2" />
+      </label>
+      <button id="random">random stream</button>
+      <button id="run">run simulation</button>
+    </section>
+
+    <section class="card">
+      <h2>Summary</h2>
+      <p id="summary">Ready.</p>
+    </section>
+
+    <section class="tables">
+      <div class="card">
+        <h3>FIFO</h3>
+        <div id="fifo"></div>
+      </div>
+      <div class="card">
+        <h3>LRU</h3>
+        <div id="lru"></div>
+      </div>
+      <div class="card">
+        <h3>OPT</h3>
+        <div id="opt"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
